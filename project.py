@@ -11,7 +11,7 @@ from sklearn.metrics import accuracy_score
 # 1. PAGE CONFIGURATION
 # ---------------------------------------------------------
 st.set_page_config(
-    page_title="EduPulse | Student Performance & Risk Analytics",
+    page_title="E-Pulse | Student Performance & Risk Analytics",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -104,7 +104,7 @@ if "user_role" not in st.session_state:
 
 
 def login_screen():
-    st.markdown("## 🎓 EduPulse: Student Academic Performance & Risk Analytics")
+    st.markdown("## 🎓 E-Pulse: Student Academic Performance & Risk Analytics")
     st.caption("Interactive Data Visualization & Predictive Early-Intervention Platform")
     st.divider()
 
@@ -205,7 +205,7 @@ def main_dashboard():
         st.download_button(
             label="📥 Download Cohort CSV",
             data=csv_bytes,
-            file_name="edupulse_student_cohort.csv",
+            file_name="e-pulse_student_cohort.csv",
             mime="text/csv",
             use_container_width=True
         )
@@ -218,7 +218,7 @@ def main_dashboard():
     ]
 
     # Header
-    st.title("🎓 EduPulse: Student Performance & Risk Analytics")
+    st.title("🎓 E-Pulse: Student Performance & Risk Analytics")
     st.caption("Follow Steps 2–4 using the sidebar filters and interactive tabs below.")
 
     if filtered_df.empty:
